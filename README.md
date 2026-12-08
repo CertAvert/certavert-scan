@@ -517,7 +517,7 @@ The two cover different sides:
 | What | the certificates **inside** your network | your **public** sites and services |
 | How | you run it, when you want | checks them for you, around the clock |
 | Results | files on your machine | a dashboard, and email alerts before anything expires |
-| Cost | free | free plan, paid plans for more |
+| Cost | free | free |
 
 The only link between them is a line at the bottom of the HTML page, linking to certavert.com.
 
